@@ -2,6 +2,7 @@
 About the project:
 This application aims at automating the traditional attendance system where attendance is marked manually. This project involves building an attendance system that uses face recognition technology to mark a student as present or absent. Besides just helping to take attendance, it also enables the administrator to send emails to the parents of the absentees so that they know that their child is absent. This practice will help prevent students from bunking their classes.
 
+
 Functionalities provided:
 This application provides the following functionalities:
 1.	See existing profiles
@@ -15,6 +16,7 @@ This application provides the following functionalities:
 9.	Send mails to parents of the absentees
 10.	 Reset the system
 
+
 Tech stack used:
 1.	HTML
 2.	CSS
@@ -22,6 +24,7 @@ Tech stack used:
 4.	Python
 5.	Django
 6.	SQLite Database
+
 
 Steps to run the project:
 Follow these steps to run the project:
